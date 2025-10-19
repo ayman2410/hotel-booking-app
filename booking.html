@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2980b9">
+  <title>Room Management - Hotel Booking</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon-192.png" type="image/png">
+</head>
+<body>
+  <div class="container">
+    <h2>🏨 Welcome, <span id="welcomeUser"></span>!</h2>
+
+    <form id="roomForm">
+      <input type="text" id="roomType" placeholder="Room Type (e.g., Deluxe Suite)" required>
+      <input type="number" id="rate" placeholder="Rate per Night ($)" required min="1">
+      <input type="number" id="capacity" placeholder="Guest Capacity" required min="1">
+      <input type="number" id="age" placeholder="Minimum Age Requirement" required min="18">
+      <select id="availability" required>
+        <option value="">-- Availability Status --</option>
+        <option value="Available">Available</option>
+        <option value="Booked">Booked</option>
+        <option value="Maintenance">Under Maintenance</option>
+      </select>
+      <button type="submit">Save Room</button>
+    </form>
+
+    <h3>📋 Room List</h3>
+    <table id="roomTable">
+      <thead>
+        <tr>
+          <th>Room Type</th>
+          <th>Rate</th>
+          <th>Capacity</th>
+          <th>Age Req.</th>
+          <th>Availability</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <button id="logoutBtn" class="logout">Logout</button>
+  </div>
+
+  <script src="booking.js"></script>
+</body>
+</html>
